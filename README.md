@@ -1,33 +1,83 @@
 <p align="center">
-  <a href="https://github.com/Solinvict/SOLARIS">
-    <img src="https://raw.githubusercontent.com/Solinvict/SOLARIS/main/assets/solaris-logo.svg" alt="Solaris — archive, believe, diverge" width="360" />
-  </a>
+  <samp>SOFTWARE · AI SYSTEMS · SCIENTIFIC EXPERIMENTATION</samp>
 </p>
 
-# Solinvict
+<h1 align="center">Solinvict</h1>
 
-I build systems that turn knowledge into memory, memory into models, and models into things that can be tested.
+<p align="center">
+  <strong>Building things, asking questions, occasionally breaking both.</strong>
+</p>
 
-Independent builder working across AI systems, autonomous experimentation, computational research, and communication infrastructure.
+<p align="center">
+  Independent developer exploring the space between software engineering,<br />
+  artificial intelligence and scientific experimentation.
+</p>
 
-## Current work
+<br />
 
-### [Solaris](https://github.com/Solinvict/SOLARIS)
+I build applications, experiment with AI architectures and spend a considerable amount of time figuring out why something that worked yesterday has decided not to work today.
 
-An archive-grounded editorial memory substrate for long-lived AI systems. Solaris keeps memory inspectable, provenance-aware, and open to correction rather than collapsing accumulated experience into fuzzy recall.
-
-### [Reality IR](https://github.com/Solinvict/reality-ir-overview)
-
-The typed epistemic spine of a source-first, governed research workbench—turning heterogeneous sources into bounded evidence, traceable judgment, institutional memory, and executable inquiry only when lineage, capability, and authority permit it.
-
-### [AEON](https://github.com/Solinvict/aeon-23-overview)
-
-A governed autonomous experimentation engine that turns approved hypotheses into constrained campaigns through design of experiments, Bayesian optimization, surrogate modelling, and separated decision and execution authority.
-
-### [Erythrea](https://www.erythrea.com)
-
-An international connectivity platform beginning with affordable voice calls for communities where internet access cannot be assumed.
+I use AI-assisted development extensively. Understanding, testing and taking responsibility for the resulting code still matters.
 
 ---
 
-I am interested in systems that do more than produce answers: systems that preserve their evidence, expose their uncertainty, and improve through contact with reality.
+## 01 / Current projects
+
+### Discovery Engine
+
+*Can a machine investigate a question without confusing a convincing answer for a correct one?*
+
+Pre-alpha infrastructure for governed autonomous scientific investigation. It brings together specialised agents, machine learning, scientific modelling, simulation, Bayesian optimisation and experimental design inside evidence-bound workflows.
+
+Current milestone results are bounded development evidence. Many capabilities remain under qualification or inactive; the project does **not** claim general scientific, optimisation or production readiness.
+
+**Python · Machine Learning · AI Agents · Bayesian Optimisation · Scientific Computing · Experimental Design · Testing**
+
+<sub>PRIVATE R&D REPOSITORY · PRE-ALPHA</sub>
+
+<br />
+
+### [Solaris](https://github.com/Solinvict/SOLARIS)
+
+*What should an AI remember, and how does it know when its memory is wrong?*
+
+An alpha research preview of an archive-grounded editorial memory substrate for long-lived AI systems. Solaris preserves provenance, separates recorded history from current belief and keeps retrieval inspectable.
+
+**Python · MCP · Knowledge Graphs · Retrieval · Provenance**
+
+[Explore Solaris →](https://github.com/Solinvict/SOLARIS)
+
+<br />
+
+### [Erythrea](https://www.erythrea.com)
+
+*Sometimes the problem isn't intelligence. It's getting a phone call through.*
+
+An international calling application connecting users to conventional telephone networks, built across native iOS, web, backend infrastructure and telecommunications providers.
+
+**Swift · React · TypeScript · Supabase · SIP/WebRTC**
+
+[Visit Erythrea →](https://www.erythrea.com)
+
+---
+
+## 02 / A few things I work with
+
+| | |
+|---|---|
+| **Languages** | Python · TypeScript · JavaScript · Swift · SQL |
+| **Applications** | React · FastAPI · PostgreSQL · Supabase |
+| **AI & systems** | Machine learning · LLMs · Agents · MCP · Model evaluation · Optimisation · Automation |
+| **Infrastructure** | Linux · Git · APIs · Networking |
+
+---
+
+## 03 / Working principles
+
+> Build something. Test it. Find the assumptions that don't survive contact with reality. Fix what can be fixed. Document what remains uncertain.
+
+I like ambitious ideas, but I prefer evidence over confidence.
+
+<p align="center">
+  <em>Most things are works in progress. That's usually where the interesting part begins.</em>
+</p>
