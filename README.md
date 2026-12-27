@@ -1,83 +1,21 @@
-<p align="center">
-  <samp>SOFTWARE · AI SYSTEMS · SCIENTIFIC EXPERIMENTATION</samp>
-</p>
+<img src="./sunrise.jpg" alt="The upper half of a drawing made of thin lines of light, like a sun coming up" width="100%">
 
-<h1 align="center">Solinvict</h1>
+# Solinvict
 
-<p align="center">
-  <strong>Building things, asking questions, occasionally breaking both.</strong>
-</p>
+It began with batteries.
 
-<p align="center">
-  Independent developer exploring the space between software engineering,<br />
-  artificial intelligence and scientific experimentation.
-</p>
+I wanted software that could choose the next experiment by itself: try something, learn from it, try something better. That became **[AEON](https://github.com/Solinvict/aeon-23-overview)**. It also left me with a question I hadn't planned on. When a machine learns something, where does it keep it, and what happens on the day that turns out to be wrong?
 
-<br />
+So I built **[Solaris](https://github.com/Solinvict/SOLARIS)**, a memory that never erases its past. What it believes can change. What happened stays, and you can always ask it where an idea came from.
 
-I build applications, experiment with AI architectures and spend a considerable amount of time figuring out why something that worked yesterday has decided not to work today.
+But remembering a thing doesn't make it true. **[Reality IR](https://github.com/Solinvict/reality-ir-overview)** came out of that worry. It keeps what was seen, what was claimed and what is only believed from turning into one another.
 
-I use AI-assisted development extensively. Understanding, testing and taking responsibility for the resulting code still matters.
+Which left the obvious dare: ask it something nobody has answered yet. **Discovery Engine** is my attempt. You bring a question, it does the investigating, and the answer it gives back is allowed to be no bigger than its evidence. It is early, and it is humbling.
 
----
+Somewhere along the way I also made **[Erythrea](https://www.erythrea.com)**, because the problem isn't always intelligence. Sometimes someone you love is in another country and the call just has to go through.
 
-## 01 / Current projects
+And then, after all that time asking machines to be right, I wanted to make one that only had to be beautiful.
 
-### Discovery Engine
+The **Mechanical Composer** is a drawing machine. There are 336 gears in it and one slow crank. Each gear train adds its own motion, and the pen follows the sum of them all. The sunrise at the top is half of one of its drawings: four circles, added together, on a sheet of paper that turns. For now the machine lives on my screen, complete down to the last gear, waiting for the day I can build it for real. I think of it as a little contribution to the beauty of math.
 
-*Can a machine investigate a question without confusing a convincing answer for a correct one?*
-
-Pre-alpha infrastructure for governed autonomous scientific investigation. It brings together specialised agents, machine learning, scientific modelling, simulation, Bayesian optimisation and experimental design inside evidence-bound workflows.
-
-Current milestone results are bounded development evidence. Many capabilities remain under qualification or inactive; the project does **not** claim general scientific, optimisation or production readiness.
-
-**Python · Machine Learning · AI Agents · Bayesian Optimisation · Scientific Computing · Experimental Design · Testing**
-
-<sub>PRIVATE R&D REPOSITORY · PRE-ALPHA</sub>
-
-<br />
-
-### [Solaris](https://github.com/Solinvict/SOLARIS)
-
-*What should an AI remember, and how does it know when its memory is wrong?*
-
-An alpha research preview of an archive-grounded editorial memory substrate for long-lived AI systems. Solaris preserves provenance, separates recorded history from current belief and keeps retrieval inspectable.
-
-**Python · MCP · Knowledge Graphs · Retrieval · Provenance**
-
-[Explore Solaris →](https://github.com/Solinvict/SOLARIS)
-
-<br />
-
-### [Erythrea](https://www.erythrea.com)
-
-*Sometimes the problem isn't intelligence. It's getting a phone call through.*
-
-An international calling application connecting users to conventional telephone networks, built across native iOS, web, backend infrastructure and telecommunications providers.
-
-**Swift · React · TypeScript · Supabase · SIP/WebRTC**
-
-[Visit Erythrea →](https://www.erythrea.com)
-
----
-
-## 02 / A few things I work with
-
-| | |
-|---|---|
-| **Languages** | Python · TypeScript · JavaScript · Swift · SQL |
-| **Applications** | React · FastAPI · PostgreSQL · Supabase |
-| **AI & systems** | Machine learning · LLMs · Agents · MCP · Model evaluation · Optimisation · Automation |
-| **Infrastructure** | Linux · Git · APIs · Networking |
-
----
-
-## 03 / Working principles
-
-> Build something. Test it. Find the assumptions that don't survive contact with reality. Fix what can be fixed. Document what remains uncertain.
-
-I like ambitious ideas, but I prefer evidence over confidence.
-
-<p align="center">
-  <em>Most things are works in progress. That's usually where the interesting part begins.</em>
-</p>
+I build with AI every day, and I answer for what comes out. Most of what you see here isn't finished. That's the part I like.
