@@ -16,6 +16,6 @@ Somewhere along the way I also made **[Erythrea](https://www.erythrea.com)**, be
 
 And then, after all that time asking machines to be right, I wanted to make one that only had to be beautiful.
 
-The **Mechanical Composer** is a drawing machine. There are 336 gears in it and one slow crank. Each gear train adds its own motion, and the pen follows the sum of them all. The sunrise at the top is half of one of its drawings: four circles, added together, on a sheet of paper that turns. For now the machine lives on my screen, complete down to the last gear, waiting for the day I can build it for real. I think of it as a little contribution to the beauty of math.
+The **[Mechanical Composer](https://solinvict.github.io/mechanical-composer/)** is a drawing machine. There are 336 gears in it and one slow crank. Each gear train adds its own motion, and the pen follows the sum of them all. The sunrise at the top is half of one of its drawings: four circles, added together, on a sheet of paper that turns. For now the machine lives on a screen, complete down to the last gear, waiting for the day I can build it for real. [It can live on yours too](https://solinvict.github.io/mechanical-composer/). I think of it as a little contribution to the beauty of math.
 
 I build with AI every day, and I answer for what comes out. Most of what you see here isn't finished. That's the part I like.
